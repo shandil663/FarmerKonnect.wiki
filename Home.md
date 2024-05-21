@@ -1,0 +1,11 @@
+Welcome to the FarmerKonnect wiki!
+![Screenshot_20240503-174023_FarmerKonnect](https://github.com/shandil663/FarmerKonnect/assets/137873370/5d91026b-55a1-4c48-a0d3-de21158e0a14)
+![Screenshot_20240503-174029_FarmerKonnect](https://github.com/shandil663/FarmerKonnect/assets/137873370/db30d8a4-94b9-49a0-84c0-befc34aafe7e)
+![Screenshot_20240503-174035_FarmerKonnect](https://github.com/shandil663/FarmerKonnect/assets/137873370/e13c497e-467a-46f2-aa39-5dc03165f268)
+![Screenshot_20240503-174042_FarmerKonnect](https://github.com/shandil663/FarmerKonnect/assets/137873370/c79b300c-e3ea-4a73-8589-fc46dfe4de2a)
+![Screenshot_20240503-174046_FarmerKonnect](https://github.com/shandil663/FarmerKonnect/assets/137873370/19ad9366-a70d-48c0-9e20-c3343f4d4a9a)
+![Screenshot_20240503-174049_FarmerKonnect](https://github.com/shandil663/FarmerKonnect/assets/137873370/e9a34e74-2c7d-4202-9053-cf933f4778c0)
+![Screenshot_20240503-174055_FarmerKonnect](https://github.com/shandil663/FarmerKonnect/assets/137873370/0a4a20b1-a97d-40bb-b9d4-b82d3142c383)
+![Screenshot_20240503-174108_FarmerKonnect](https://github.com/shandil663/FarmerKonnect/assets/137873370/59a6e94e-70a9-48b2-b765-70d2fad2065a)
+![Screenshot_20240503-174113_FarmerKonnect](https://github.com/shandil663/FarmerKonnect/assets/137873370/a5439402-0f7b-4499-834f-316c8ce3e9c6)
+![Screenshot_20240503-174504_FarmerKonnect](https://github.com/shandil663/FarmerKonnect/assets/137873370/5a963a6c-350a-499e-9cde-6a30b66ffec3)
